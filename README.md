@@ -34,4 +34,4 @@ An interactive Power BI dashboard analyzing 4 years (2018–2021) of call center
 Open `Power_bi_call.pbix` in [Power BI Desktop](https://www.microsoft.com/power-platform/products/power-bi/downloads) (free) to explore the interactive report.
 
 ---
-*Project completed as part of a Data Analyst training program (2023–2024).*
+
