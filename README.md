@@ -1,4 +1,3 @@
-# call-center-performance-dashboard-POWER BI
 # 📞 Call Center Performance Dashboard (Power BI)
 
 ## Overview
